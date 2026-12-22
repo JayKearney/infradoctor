@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## v1.2.N - 2026-12-22
+### Security
+- Bump PyYAML 6.0.3 → 6.0.4 (fixes merge-key DoS when parsing services.yaml)
+### Changed
+- Python 3.10+ now required for the python-version input
+
 ## [1.2.3] - 2026-10-27
 
 ### Changed
